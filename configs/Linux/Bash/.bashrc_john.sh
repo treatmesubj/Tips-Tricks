@@ -281,7 +281,13 @@ gurl() {
 
     local base=$(
         git config --get remote.origin.url \
-        | sed -e "s+\.git$+/blob/$branch+" -e 's/^git@//' -e 's+com:+com/+'
+        | sed -E \
+            -e 's+\.git$++' \
+            -e 's+^(https?|ssh)://++' \
+            -e 's+^git@++' \
+            -e 's+^[^@/]*@++' \
+            -e 's+com:+com/+' \
+            -e "s+$+/blob/$branch+"
     )
     [[ -z "$base" ]] && return 1
 
