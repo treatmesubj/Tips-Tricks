@@ -34,6 +34,8 @@ git log -p --grep=regex
 # pickaxe; where string in commit contents
 git log -i -Sstring --oneline -- path/file.yaml
 
+# archaeology
+
 # log by author
 git log -p --author="John.Hupperts@ibm.com"
 # my commits where contents contain word 'patch'
@@ -41,6 +43,10 @@ git log --author="John.Hupperts@ibm.com" -i -Spatch --oneline
 # log across all branches by author
 git log --all --stat --author="John.Hupperts@ibm.com"
 git log --all --stat --author=".*john.*" --regexp-ignore-case
+git log --all --author="john.hupperts@ibm.com" -i -Smy_change_string --oneline
+
+
+
 # branches with last commit by author
 git log-lil -10 --all --simplify-by-decoration --date-order --author="John.Hupperts@ibm.com"
 
