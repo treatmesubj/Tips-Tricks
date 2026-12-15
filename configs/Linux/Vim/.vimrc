@@ -357,6 +357,7 @@ command! -range=% -nargs=+ Surround :call Surround(<f-args>)
 "
 " vertical list of incrementing numbers
 "   <CTRL-v> to highlight numbers you want to increment then g<CTRL-a>
+"   <CTRL-v> to highlight numbers you want to decrement then g<CTRL-x>
 "
 " screen moves
 "  <CTRL-u> scroll 1/2 page up
