@@ -260,6 +260,7 @@ export FZF_DEFAULT_OPTS="--bind up:preview-up+preview-up,down:preview-down+previ
 source /usr/share/doc/fzf/examples/key-bindings.bash  # fzf \C-r reverse search
 
 # man pages in nvim
+# gO keymap to navigate sections
 export MANPAGER='nvim +Man! -c "set nowrap"'
 export MANWIDTH=999
 
