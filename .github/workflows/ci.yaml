@@ -1,0 +1,26 @@
+name: see-eye
+on:
+  push:
+  pull_request:
+jobs:
+  big-test:
+    runs-on: ubuntu-slim
+    steps:
+      - name: step-1
+        shell: bash -e {0}
+        run: |
+          type -a bash
+          bash --version
+      - name: step-2
+        shell: bash {0}
+        run: |
+          cat << 'EOF'
+                  `'::.
+              _________H ,%%&%,
+             /\     _   \%&&%%&%
+            /  \___/^\___\%&%%&&
+            |  | []   [] |%\Y&%'
+            |  |   .-.   | ||
+          ~~@._|@@_|||_@@|~||~~~~~~~~~~~~~
+               `""") )"""`
+          EOF
